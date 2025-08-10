@@ -1,0 +1,32 @@
+# GitHub Setup Commands for DevOps Dashboard
+# Copy and paste these commands one by one in your terminal
+
+# 1. Navigate to project directory
+cd C:\Users\nupur\Desktop\devops-dashboard
+
+# 2. Initialize git repository (if not already done)
+git init
+
+# 3. Add all files to git
+git add .
+
+# 4. Create initial commit
+git commit -m "Initial commit: DevOps Dashboard for GitHub repository analytics"
+
+# 5. Add your GitHub repository as remote
+# Replace YOUR_USERNAME with your actual GitHub username
+git remote add origin https://github.com/YOUR_USERNAME/devops-dashboard.git
+
+# 6. Rename branch to main (if needed)
+git branch -M main
+
+# 7. Push to GitHub
+git push -u origin main
+
+# If you get authentication issues, use:
+git push -u origin main --force
+
+# Alternative if the above doesn't work:
+# First pull any existing content (if any)
+git pull origin main --allow-unrelated-histories
+git push -u origin main
