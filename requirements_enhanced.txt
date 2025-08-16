@@ -1,0 +1,47 @@
+# Enhanced DevOps Dashboard Requirements
+# Core Flask dependencies
+Flask==2.3.3
+flask-cors==4.0.0
+flask-limiter==3.5.0
+gunicorn==21.2.0
+
+# HTTP requests and API handling
+requests==2.31.0
+urllib3==2.0.7
+
+# Environment and configuration
+python-dotenv==1.0.0
+
+# Caching and session management
+redis==5.0.1
+
+# Security and validation
+Werkzeug==2.3.7
+PyJWT==2.8.0
+
+# Logging and monitoring
+python-json-logger==2.0.7
+
+# Testing dependencies
+pytest==7.4.3
+pytest-flask==1.2.0
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+
+# Development dependencies
+black==23.10.1
+flake8==6.1.0
+mypy==1.7.1
+
+# Optional dependencies for advanced features
+celery==5.3.4
+sqlalchemy==2.0.23
+alembic==1.12.1
+
+# Production dependencies
+psycopg2-binary==2.9.9
+whitenoise==6.6.0
+
+# Monitoring and health checks
+prometheus-client==0.19.0
+healthcheck==1.3.3

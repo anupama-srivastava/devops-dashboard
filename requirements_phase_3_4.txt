@@ -1,0 +1,18 @@
+# Core Flask dependencies
+Flask
+flask-cors
+requests
+python-dotenv
+gunicorn
+
+# Redis for caching and session storage
+redis
+
+# PDF generation for export features
+reportlab
+
+# Rate limiting
+flask-limiter
+
+# WebSocket support (optional for real-time features)
+flask-socketio

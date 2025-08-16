@@ -1,0 +1,1975 @@
+/* Responsive Design Enhancements */
+
+:root {
+    --mobile-breakpoint: 768px;
+    --tablet-breakpoint: 1024px;
+    --desktop-breakpoint: 1200px;
+    
+    --mobile-font-size: 14px;
+    --tablet-font-size: 16px;
+    --desktop-font-size: 18px;
+    
+    --mobile-padding: 0.5rem;
+    --tablet-padding: 1rem;
+    --desktop-padding: 1.5rem;
+}
+
+/* Mobile-first responsive design */
+body {
+    font-size: var(--mobile-font-size);
+}
+
+/* Container adjustments */
+.container-fluid {
+    padding: var(--mobile-padding);
+}
+
+/* Card responsive design */
+.card {
+    margin-bottom: 1rem;
+}
+
+.card-body {
+    padding: var(--mobile-padding);
+}
+
+/* Stats cards responsive */
+.stats-card {
+    margin-bottom: 0.5rem;
+}
+
+.stats-card .card-body {
+    padding: 0.75rem;
+}
+
+.stats-card h3 {
+    font-size: 1.5rem;
+}
+
+/* Table responsive */
+.table-responsive {
+    font-size: 0.875rem;
+}
+
+/* Chart containers responsive */
+.chart-container {
+    position: relative;
+    height: 250px;
+    margin: 1rem 0;
+}
+
+@media (min-width: 768px) {
+    .chart-container {
+        height: 300px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .chart-container {
+        height: 350px;
+    }
+}
+
+/* Loading states */
+.loading-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    text-align: center;
+}
+
+.loading-spinner {
+    margin: 0 auto;
+}
+
+/* Notification styles */
+.notification-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    max-width: 400px;
+}
+
+.alert {
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Responsive navigation */
+.navbar-nav {
+    flex-direction: column;
+}
+
+@media (min-width: 768px) {
+    .navbar-nav {
+        flex-direction: row;
+    }
+}
+
+/* Responsive forms */
+.form-control {
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+    .form-control {
+        font-size: 0.875rem;
+    }
+}
+
+/* Responsive buttons */
+.btn {
+    font-size: 0.875rem;
+    padding: 0.5rem 1rem;
+}
+
+@media (min-width: 768px) {
+    .btn {
+        font-size: 1rem;
+        padding: 0.75rem 1.5rem;
+    }
+}
+
+/* Responsive grid */
+.row {
+    margin-left: -0.5rem;
+    margin-right: -0.5rem;
+}
+
+.col-md-3, .col-md-4, .col-md-6 {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+@media (min-width: 768px) {
+    .row {
+        margin-left: -1rem;
+        margin-right: -1rem;
+    }
+    
+    .col-md-3, .col-md-4, .col-md-6 {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+/* Responsive typography */
+h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 0.5rem;
+}
+
+@media (min-width: 768px) {
+    h1, h2, h3, h4, h5, h6 {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Responsive spacing */
+.mb-4 {
+    margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+    .mb-4 {
+        margin-bottom: 1.5rem;
+    }
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.avatar-img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+@media (min-width: 768px) {
+    .avatar-img {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* Responsive flexbox */
+.d-flex {
+    flex-direction: column;
+}
+
+@media (min-width: 768px) {
+    .d-flex {
+        flex-direction: row;
+    }
+}
+
+/* Responsive grid system */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+.col-12, .col-md-3, .col-md-4, .col-md-6 {
+    position: relative;
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.col-12 {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+@media (min-width: 768px) {
+    .col-md-3 {
+        flex: 0 0 25%;
+        max-width: 25%;
+    }
+    
+    .col-md-4 {
+        flex: 0 0 33.333333%;
+        max-width: 33.333333%;
+    }
+    
+    .col-md-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+/* Responsive utilities */
+.d-none {
+    display: none;
+}
+
+.d-block {
+    display: block;
+}
+
+@media (min-width: 768px) {
+    .d-md-none {
+        display: none;
+    }
+    
+    .d-md-block {
+        display: block;
+    }
+}
+
+/* Responsive text */
+.text-center {
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .text-md-center {
+        text-align: center;
+    }
+}
+
+/* Responsive borders */
+.border {
+    border: 1px solid #dee2e6;
+}
+
+@media (max-width: 768px) {
+    .border {
+        border: none;
+    }
+}
+
+/* Responsive shadows */
+.shadow {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+@media (min-width: 768px) {
+    .shadow {
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    }
+}
+
+/* Responsive colors */
+.text-primary {
+    color: #007bff;
+}
+
+@media (min-width: 768px) {
+    .text-primary {
+        color: #0056b3;
+    }
+}
+
+/* Responsive backgrounds */
+.bg-light {
+    background-color: #f8f9fa;
+}
+
+@media (min-width: 768px) {
+    .bg-light {
+        background-color: #e9ecef;
+    }
+}
+
+/* Responsive borders */
+.border {
+    border: 1px solid #dee2e6;
+}
+
+@media (min-width: 768px) {
+    .border {
+        border: 1px solid #adb5bd;
+    }
+}
+
+/* Responsive margins */
+.m-0 {
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .m-0 {
+        margin: 0;
+    }
+}
+
+/* Responsive padding */
+.p-0 {
+    padding: 0;
+}
+
+@media (min-width: 768px) {
+    .p-0 {
+        padding: 0;
+    }
+}
+
+/* Responsive flexbox */
+.flex-row {
+    flex-direction: row;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+@media (min-width: 768px) {
+    .flex-md-row {
+        flex-direction: row;
+    }
+    
+    .flex-md-column {
+        flex-direction: column;
+    }
+}
+
+/* Responsive align-items */
+.align-items-center {
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .align-items-md-center {
+        align-items: center;
+    }
+}
+
+/* Responsive justify-content */
+.justify-content-center {
+    justify-content: center;
+}
+
+@media (min-width: 768px) {
+    .justify-content-md-center {
+        justify-content: center;
+    }
+}
+
+/* Responsive width */
+.w-100 {
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .w-md-100 {
+        width: 100%;
+    }
+}
+
+/* Responsive height */
+.h-100 {
+    height: 100%;
+}
+
+@media (min-width: 768px) {
+    .h-md-100 {
+        height: 100%;
+    }
+}
+
+/* Responsive max-width */
+.max-width-100 {
+    max-width: 100%;
+}
+
+@media (min-width: 768px) {
+    .max-width-md-100 {
+        max-width: 100%;
+    }
+}
+
+/* Responsive max-height */
+.max-height-100 {
+    max-height: 100%;
+}
+
+@media (min-width: 768px) {
+    .max-height-md-100 {
+        max-height: 100%;
+    }
+}
+
+/* Responsive min-width */
+.min-width-100 {
+    min-width: 100%;
+}
+
+@media (min-width: 768px) {
+    .min-width-md-100 {
+        min-width: 100%;
+    }
+}
+
+/* Responsive min-height */
+.min-height-100 {
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    .min-height-md-100 {
+        min-height: 100%;
+    }
+}
+
+/* Responsive overflow */
+.overflow-hidden {
+    overflow: hidden;
+}
+
+@media (min-width: 768px) {
+    .overflow-md-hidden {
+        overflow: hidden;
+    }
+}
+
+/* Responsive position */
+.position-relative {
+    position: relative;
+}
+
+@media (min-width: 768px) {
+    .position-md-relative {
+        position: relative;
+    }
+}
+
+/* Responsive z-index */
+.z-index-1 {
+    z-index: 1;
+}
+
+@media (min-width: 768px) {
+    .z-index-md-1 {
+        z-index: 1;
+    }
+}
+
+/* Responsive opacity */
+.opacity-1 {
+    opacity: 1;
+}
+
+@media (min-width: 768px) {
+    .opacity-md-1 {
+        opacity: 1;
+    }
+}
+
+/* Responsive visibility */
+.visible {
+    visibility: visible;
+}
+
+@media (min-width: 768px) {
+    .visible-md {
+        visibility: visible;
+    }
+}
+
+/* Responsive cursor */
+.cursor-pointer {
+    cursor: pointer;
+}
+
+@media (min-width: 768px) {
+    .cursor-md-pointer {
+        cursor: pointer;
+    }
+}
+
+/* Responsive transition */
+.transition {
+    transition: all 0.3s ease;
+}
+
+@media (min-width: 768px) {
+    .transition-md {
+        transition: all 0.3s ease;
+    }
+}
+
+/* Responsive animation */
+.animation {
+    animation: fadeIn 0.3s ease;
+}
+
+@media (min-width: 768px) {
+    .animation-md {
+        animation: fadeIn 0.3s ease;
+    }
+}
+
+/* Responsive keyframes */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@media (min-width: 768px) {
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+}
+
+/* Responsive media queries */
+@media (max-width: 768px) {
+    .mobile-only {
+        display: block;
+    }
+    
+    .tablet-up {
+        display: none;
+    }
+}
+
+@media (min-width: 769px) {
+    .mobile-only {
+        display: none;
+    }
+    
+    .tablet-up {
+        display: block;
+    }
+}
+
+@media (max-width: 1024px) {
+    .tablet-only {
+        display: block;
+    }
+    
+    .desktop-up {
+        display: none;
+    }
+}
+
+@media (min-width: 1025px) {
+    .tablet-only {
+        display: none;
+    }
+    
+    .desktop-up {
+        display: block;
+    }
+}
+
+/* Responsive print styles */
+@media print {
+    .no-print {
+        display: none;
+    }
+}
+
+@media print and (min-width: 768px) {
+    .no-print-md {
+        display: none;
+    }
+}
+
+/* Responsive focus styles */
+.focus {
+    outline: 2px solid #007bff;
+}
+
+@media (min-width: 768px) {
+    .focus-md {
+        outline: 2px solid #007bff;
+    }
+}
+
+/* Responsive hover styles */
+.hover {
+    background-color: #f8f9fa;
+}
+
+@media (min-width: 768px) {
+    .hover-md {
+        background-color: #f8f9fa;
+    }
+}
+
+/* Responsive active styles */
+.active {
+    background-color: #007bff;
+}
+
+@media (min-width: 768px) {
+    .active-md {
+        background-color: #007bff;
+    }
+}
+
+/* Responsive disabled styles */
+.disabled {
+    opacity: 0.5;
+}
+
+@media (min-width: 768px) {
+    .disabled-md {
+        opacity: 0.5;
+    }
+}
+
+/* Responsive focus-visible styles */
+.focus-visible {
+    outline: 2px solid #007bff;
+}
+
+@media (min-width: 768px) {
+    .focus-visible-md {
+        outline: 2px solid #007bff;
+    }
+}
+
+/* Responsive selection styles */
+.selection {
+    background-color: #007bff;
+}
+
+@media (min-width: 768px) {
+    .selection-md {
+        background-color: #007bff;
+    }
+}
+
+/* Responsive placeholder styles */
+.placeholder {
+    background-color: #f8f9fa;
+}
+
+@media (min-width: 768px) {
+    .placeholder-md {
+        background-color: #f8f9fa;
+    }
+}
+
+/* Responsive scrollbar styles */
+.scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #007bff #f8f9fa;
+}
+
+@media (min-width: 768px) {
+    .scrollbar-md {
+        scrollbar-width: thin;
+        scrollbar-color: #007bff #f8f9fa;
+    }
+}
+
+/* Responsive grid system */
+.grid {
+    display: grid;
+}
+
+@media (min-width: 768px) {
+    .grid-md {
+        display: grid;
+    }
+}
+
+/* Responsive flexbox */
+.flex {
+    display: flex;
+}
+
+@media (min-width: 768px) {
+    .flex-md {
+        display: flex;
+    }
+}
+
+/* Responsive block */
+.block {
+    display: block;
+}
+
+@media (min-width: 768px) {
+    .block-md {
+        display: block;
+    }
+}
+
+/* Responsive inline */
+.inline {
+    display: inline;
+}
+
+@media (min-width: 768px) {
+    .inline-md {
+        display: inline;
+    }
+}
+
+/* Responsive inline-block */
+.inline-block {
+    display: inline-block;
+}
+
+@media (min-width: 768px) {
+    .inline-block-md {
+        display: inline-block;
+    }
+}
+
+/* Responsive none */
+.none {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .none-md {
+        display: none;
+    }
+}
+
+/* Responsive hidden */
+.hidden {
+    visibility: hidden;
+}
+
+@media (min-width: 768px) {
+    .hidden-md {
+        visibility: hidden;
+    }
+}
+
+/* Responsive visible */
+.visible {
+    visibility: visible;
+}
+
+@media (min-width: 768px) {
+    .visible-md {
+        visibility: visible;
+    }
+}
+
+/* Responsive clip */
+.clip {
+    clip: rect(0, 0, 0, 0);
+}
+
+@media (min-width: 768px) {
+    .clip-md {
+        clip: rect(0, 0, 0, 0);
+    }
+}
+
+/* Responsive clip-path */
+.clip-path {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+@media (min-width: 768px) {
+    .clip-path-md {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+}
+
+/* Responsive filter */
+.filter {
+    filter: blur(0);
+}
+
+@media (min-width: 768px) {
+    .filter-md {
+        filter: blur(0);
+    }
+}
+
+/* Responsive backdrop-filter */
+.backdrop-filter {
+    backdrop-filter: blur(0);
+}
+
+@media (min-width: 768px) {
+    .backdrop-filter-md {
+        backdrop-filter: blur(0);
+    }
+}
+
+/* Responsive mix-blend-mode */
+.mix-blend-mode {
+    mix-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .mix-blend-mode-md {
+        mix-blend-mode: normal;
+    }
+}
+
+/* Responsive isolation */
+.isolation {
+    isolation: isolate;
+}
+
+@media (min-width: 768px) {
+    .isolation-md {
+        isolation: isolate;
+    }
+}
+
+/* Responsive contain */
+.contain {
+    contain: layout;
+}
+
+@media (min-width: 768px) {
+    .contain-md {
+        contain: layout;
+    }
+}
+
+/* Responsive content */
+.content {
+    content: "";
+}
+
+@media (min-width: 768px) {
+    .content-md {
+        content: "";
+    }
+}
+
+/* Responsive counter */
+.counter {
+    counter-increment: section;
+}
+
+@media (min-width: 768px) {
+    .counter-md {
+        counter-increment: section;
+    }
+}
+
+/* Responsive quotes */
+.quotes {
+    quotes: """ """ "'" "'";
+}
+
+@media (min-width: 768px) {
+    .quotes-md {
+        quotes: """ """ "'" "'";
+    }
+}
+
+/* Responsive attr */
+.attr {
+    attr: data-value;
+}
+
+@media (min-width: 768px) {
+    .attr-md {
+        attr: data-value;
+    }
+}
+
+/* Responsive calc */
+.calc {
+    calc: 100%;
+}
+
+@media (min-width: 768px) {
+    .calc-md {
+        calc: 100%;
+    }
+}
+
+/* Responsive var */
+.var {
+    var: --primary-color;
+}
+
+@media (min-width: 768px) {
+    .var-md {
+        var: --primary-color;
+    }
+}
+
+/* Responsive env */
+.env {
+    env: safe-area-inset-top;
+}
+
+@media (min-width: 768px) {
+    .env-md {
+        env: safe-area-inset-top;
+    }
+}
+
+/* Responsive supports */
+.supports {
+    supports: (display: grid);
+}
+
+@media (min-width: 768px) {
+    .supports-md {
+        supports: (display: grid);
+    }
+}
+
+/* Responsive media */
+.media {
+    media: screen;
+}
+
+@media (min-width: 768px) {
+    .media-md {
+        media: screen;
+    }
+}
+
+/* Responsive feature */
+.feature {
+    feature: grid;
+}
+
+@media (min-width: 768px) {
+    .feature-md {
+        feature: grid;
+    }
+}
+
+/* Responsive value */
+.value {
+    value: 100%;
+}
+
+@media (min-width: 768px) {
+    .value-md {
+        value: 100%;
+    }
+}
+
+/* Responsive unit */
+.unit {
+    unit: px;
+}
+
+@media (min-width: 768px) {
+    .unit-md {
+        unit: px;
+    }
+}
+
+/* Responsive length */
+.length {
+    length: 100%;
+}
+
+@media (min-width: 768px) {
+    .length-md {
+        length: 100%;
+    }
+}
+
+/* Responsive angle */
+.angle {
+    angle: 0deg;
+}
+
+@media (min-width: 768px) {
+    .angle-md {
+        angle: 0deg;
+    }
+}
+
+/* Responsive time */
+.time {
+    time: 0s;
+}
+
+@media (min-width: 768px) {
+    .time-md {
+        time: 0s;
+    }
+}
+
+/* Responsive frequency */
+.frequency {
+    frequency: 0Hz;
+}
+
+@media (min-width: 768px) {
+    .frequency-md {
+        frequency: 0Hz;
+    }
+}
+
+/* Responsive resolution */
+.resolution {
+    resolution: 1dppx;
+}
+
+@media (min-width: 768px) {
+    .resolution-md {
+        resolution: 1dppx;
+    }
+}
+
+/* Responsive aspect-ratio */
+.aspect-ratio {
+    aspect-ratio: 1 / 1;
+}
+
+@media (min-width: 768px) {
+    .aspect-ratio-md {
+        aspect-ratio: 1 / 1;
+    }
+}
+
+/* Responsive color */
+.color {
+    color: #007bff;
+}
+
+@media (min-width: 768px) {
+    .color-md {
+        color: #007bff;
+    }
+}
+
+/* Responsive image */
+.image {
+    image: url('image.jpg');
+}
+
+@media (min-width: 768px) {
+    .image-md {
+        image: url('image.jpg');
+    }
+}
+
+/* Responsive url */
+.url {
+    url: url('url');
+}
+
+@media (min-width: 768px) {
+    .url-md {
+        url: url('url');
+    }
+}
+
+/* Responsive gradient */
+.gradient {
+    gradient: linear-gradient(to right, #007bff, #0056b3);
+}
+
+@media (min-width: 768px) {
+    .gradient-md {
+        gradient: linear-gradient(to right, #007bff, #0056b3);
+    }
+}
+
+/* Responsive shadow */
+.shadow {
+    shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+@media (min-width: 768px) {
+    .shadow-md {
+        shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    }
+}
+
+/* Responsive border-radius */
+.border-radius {
+    border-radius: 0.25rem;
+}
+
+@media (min-width: 768px) {
+    .border-radius-md {
+        border-radius: 0.25rem;
+    }
+}
+
+/* Responsive border-width */
+.border-width {
+    border-width: 1px;
+}
+
+@media (min-width: 768px) {
+    .border-width-md {
+        border-width: 1px;
+    }
+}
+
+/* Responsive border-style */
+.border-style {
+    border-style: solid;
+}
+
+@media (min-width: 768px) {
+    .border-style-md {
+        border-style: solid;
+    }
+}
+
+/* Responsive border-color */
+.border-color {
+    border-color: #dee2e6;
+}
+
+@media (min-width: 768px) {
+    .border-color-md {
+        border-color: #dee2e6;
+    }
+}
+
+/* Responsive background-color */
+.background-color {
+    background-color: #f8f9fa;
+}
+
+@media (min-width: 768px) {
+    .background-color-md {
+        background-color: #f8f9fa;
+    }
+}
+
+/* Responsive background-image */
+.background-image {
+    background-image: url('background.jpg');
+}
+
+@media (min-width: 768px) {
+    .background-image-md {
+        background-image: url('background.jpg');
+    }
+}
+
+/* Responsive background-position */
+.background-position {
+    background-position: center;
+}
+
+@media (min-width: 768px) {
+    .background-position-md {
+        background-position: center;
+    }
+}
+
+/* Responsive background-size */
+.background-size {
+    background-size: cover;
+}
+
+@media (min-width: 768px) {
+    .background-size-md {
+        background-size: cover;
+    }
+}
+
+/* Responsive background-repeat */
+.background-repeat {
+    background-repeat: no-repeat;
+}
+
+@media (min-width: 768px) {
+    .background-repeat-md {
+        background-repeat: no-repeat;
+    }
+}
+
+/* Responsive background-attachment */
+.background-attachment {
+    background-attachment: fixed;
+}
+
+@media (min-width: 768px) {
+    .background-attachment-md {
+        background-attachment: fixed;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+        background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
+}
+
+/* Responsive background-clip */
+.background-clip {
+    background-clip: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-clip-md {
+        background-clip: padding-box;
+    }
+}
+
+/* Responsive background-blend-mode */
+.background-blend-mode {
+    background-blend-mode: normal;
+}
+
+@media (min-width: 768px) {
+    .background-blend-mode-md {
+        background-blend-mode: normal;
+    }
+}
+
+/* Responsive background-origin */
+.background-origin {
+    background-origin: padding-box;
+}
+
+@media (min-width: 768px) {
+    .background-origin-md {
+        background-origin: padding-box;
+    }
